@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="ARK Music — independent music label under NAG Studios. Where Rhythm Finds Its Voice.">
+  <title>ARK Music — Where Rhythm Finds Its Voice</title>
+  <link rel="icon" type="image/png" href="/assets/ark-music-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="loader" id="loader">
+    <img src="/assets/ark-music-logo.png" alt="ARK Music logo">
+    <span>WHERE RHYTHM FINDS ITS VOICE</span>
+    <div class="loader-line"><i></i></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ARK Music home">
+      <img src="/assets/ark-music-logo.png" alt="ARK Music">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="#home">Home</a>
+      <a href="#music">Music</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> INDEPENDENT MUSIC LABEL · UNDER NAG STUDIOS</p>
+        <h1>WHERE RHYTHM<br>FINDS ITS <em>VOICE.</em></h1>
+        <p class="hero-copy">Original Hindi music. Romantic melodies. Stories that stay with you.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#music">Explore music <span>↗</span></a>
+          <a class="button button-outline" href="https://www.youtube.com/@arkmusic.official" target="_blank" rel="noopener">Visit YouTube</a>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">ARK<span>®</span></div>
+      <div class="hero-bottom"><span>ARK MUSIC</span><span>EST. · NAG STUDIOS</span><span>01 / 04</span></div>
+    </section>
+
+    <section class="section music-section" id="music">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">THE SOUND OF ARK</p><h2>Discover the <em>music.</em></h2></div>
+        <p class="section-note">Fresh releases and listener favourites, straight from our YouTube channel.</p>
+      </div>
+
+      <div class="subheading"><h3>Latest releases</h3><span class="live-dot">UPDATED FROM YOUTUBE</span></div>
+      <div class="video-grid" id="latestGrid">
+        <div class="loading-card">Loading latest releases…</div>
+      </div>
+
+      <div class="subheading popular-heading"><h3>Popular releases</h3><span class="muted-label">MOST VIEWED</span></div>
+      <div class="video-grid" id="popularGrid">
+        <div class="loading-card">Loading popular releases…</div>
+      </div>
+      <p class="api-note" id="apiNote">Videos are provided by the official ARK Music YouTube channel.</p>
+    </section>
+
+    <section class="archive-band">
+      <div class="archive-inner reveal">
+        <div><p class="eyebrow">THE ARK MUSIC COLLECTION</p><h2>Every song has<br><em>a story.</em></h2></div>
+        <div class="archive-copy">
+          <p>Explore ARK Originals, romantic songs, albums and the earlier NAG Music catalogue in one place.</p>
+          <a class="text-link" href="#catalogue">Explore the catalogue <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalogue-section" id="catalogue">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">EXPLORE THE COLLECTION</p><h2>Music <em>catalogue.</em></h2></div>
+        <p class="section-note">A home for singles, albums, original projects and the NAG Music archive.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#music"><span>01</span><strong>ARK Originals</strong><i>↗</i></a>
+        <a class="category-card" href="#music"><span>02</span><strong>Romantic Songs</strong><i>↗</i></a>
+        <a class="category-card" href="#albums"><span>03</span><strong>Albums</strong><i>↗</i></a>
+        <a class="category-card" href="#nag-archive"><span>04</span><strong>NAG Music Archives</strong><i>↗</i></a>
+      </div>
+      <div class="subheading upcoming-title" id="albums"><h3>Albums & upcoming releases</h3><span class="muted-label">MORE TO COME</span></div>
+      <div class="upcoming-panel">
+        <div class="upcoming-symbol">✳</div>
+        <div><h4>New chapters are on the way.</h4><p>Album pages and upcoming release announcements will be added as projects are officially announced.</p></div>
+      </div>
+      <div id="nag-archive" class="archive-caption"><span>NAG MUSIC ARCHIVE</span><p>Earlier releases from NAG Music will remain part of the label's story.</p></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-logo reveal"><img src="/assets/ark-music-logo.png" alt="ARK Music logo"></div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>Independent sound.<br><em>Honest stories.</em></h2>
+        <p>ARK Music is an independent music label under NAG Studios, focused on original Hindi music, romantic melodies, emotional storytelling, albums, singles and exclusive music projects.</p>
+        <p class="signature">ARK MUSIC <span>— WHERE RHYTHM FINDS ITS VOICE</span></p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner reveal">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have a project<br>in <em>mind?</em></h2>
+        <a class="contact-email" href="mailto:contactnagstudios@gmail.com">contactnagstudios@gmail.com <span>↗</span></a>
+        <div class="social-links">
+          <a href="https://www.instagram.com/ig.arkmusicofficial/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.youtube.com/@arkmusic.official" target="_blank" rel="noopener">YouTube ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="footer-brand">ARK<span> MUSIC</span></a>
+    <p>© ARK Music. All Rights Reserved.</p>
+    <a href="#home" class="back-top" aria-label="Back to top">↑</a>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
